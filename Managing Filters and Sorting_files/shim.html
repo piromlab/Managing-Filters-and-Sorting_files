@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://4jddk7y3e2gwidr205inl13opj7gvutv0nfxckgaxji0ihue8a-h842232647.scf.usercontent.goog/28f3bf53-0b8c-4a8f-b467-05da6a05705a -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI1Yjk4NGMwZjM3ZWMtcmVwb3J0X2dlbmVyYXRvcl9ndWlkZS5odG1sLTIyMiJ9LCJleHAiOjE3NjU4NjA3NzIsImlhdCI6MTc2NTg1NzE3MiwiYWxnIjoiUlMyNTYifQ.eCZNfkb3ufLr8eCjEbgrkBjxkFgNR736oO_gGK7q2QavgwurNLFFSK9q8_IjSFL-T6G9DOk0-BUdojiybaycfxQj7tgPiCAG6ViODsgBkQrExX5P9drmmgSUBJKHAZBfaKa-vS8afAdbMXktGOg6D9SwjqVRosNIcN_WmXn8HkY9ZVJP4RE8-8dU5WVDW3gF7EvSRXlhrDIxvkKtszsFLAwhNvfB8rc0B1i7JZ56ewAroSEXL2aiKuQTwZBGZ579UyH1rs1TKtKhEC8zqM8VxCBI1_yG1yyLzwyuEDbJ7e3t2CgwwqjLl31oVLJuOBJCph0lF2OEc9rTeovhOBaT1g","5b984c0f37ec-report_generator_guide.html-222")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการจัดการตัวกรองและการจัดเรียง - Report Generator</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    
+    <!-- Google Fonts: Prompt for Thai support -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f3f4f6; /* Warm neutral background */
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        /* Custom scrollbar for simulator panels */
+        .custom-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scroll::-webkit-scrollbar-track {
+            background: #f1f1f1; 
+        }
+        .custom-scroll::-webkit-scrollbar-thumb {
+            background: #c1c1c1; 
+            border-radius: 4px;
+        }
+        .custom-scroll::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8; 
+        }
+    </style>
+
+    <!-- Chosen Palette: Corporate Blue & Clean White -->
+    <!-- Primary: #2563EB (Blue-600), Secondary: #64748B (Slate-500), Background: #F3F4F6 (Gray-100) -->
+    
+    <!-- Application Structure Plan: 
+         1. Header: Title and Navigation.
+         2. Main Content Area: Dynamic switching based on navigation.
+            - Dashboard: Intro text + Chart showing performance impact of filters.
+            - Add Filter Sim: Step-by-step interactive guide mimicking the right-click menu.
+            - Manage Filter Sim: Form to practice creating logic (Operator/Operand).
+            - Sorting Sim: Interactive table to demonstrate sorting.
+            - Help/Reference: Summary of operators and help topics.
+         3. Footer: Simple credits/ref.
+         This structure breaks the linear PDF into task-based learning modules.
+    -->
+
+    <!-- Visualization & Content Choices:
+         - Performance Chart (Chart.js): Visualizes "Why filter?" text from report.
+         - Interactive Mock UI: Replaces static screenshots with clickable elements to teach muscle memory.
+         - Dynamic Tables: Show immediate feedback of sorting/filtering logic.
+         - NO SVG/Mermaid: All icons are Unicode or CSS shapes. Charts are Canvas.
+    -->
+    
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sticky{position:sticky}.top-0{top:0px}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:0.5rem}.mr-2{margin-right:0.5rem}.mt-12{margin-top:3rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.min-h-screen{min-height:100vh}.w-full{width:100%}.max-w-7xl{max-width:80rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-8{gap:2rem}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.rounded-md{border-radius:0.375rem}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-t{border-top-width:1px}.border-l-4{border-left-width:4px}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-blue-500{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-blue-100{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-4{padding-left:1rem;padding-right:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-base{font-size:1rem;line-height:1.5rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.font-medium{font-weight:500}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-blue-700{--tw-text-opacity:1;color:rgb(29 78 216 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-200{transition-duration:200ms}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:text-base{font-size:1rem;line-height:1.5rem}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-600 mr-2">📊</span>
+                    <span class="font-semibold text-xl tracking-tight text-slate-700">Report Generator Guide</span>
+                </div>
+                <div class="hidden md:flex space-x-4 items-center" id="nav-menu"><button onclick="navigateTo(&#39;overview&#39;)" id="nav-btn-overview" class="px-3 py-2 rounded-md text-sm font-medium bg-blue-100 text-blue-700 shadow-sm">
+                    🏠 ภาพรวม (Overview)
+                </button><button onclick="navigateTo(&#39;add-filter&#39;)" id="nav-btn-add-filter" class="px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 hover:bg-blue-50 hover:text-blue-600 text-slate-600">
+                    ➕ เพิ่มตัวกรอง (Add Filters)
+                </button><button onclick="navigateTo(&#39;manage-filter&#39;)" id="nav-btn-manage-filter" class="px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 hover:bg-blue-50 hover:text-blue-600 text-slate-600">
+                    ⚙️ จัดการตัวกรอง (Manage)
+                </button><button onclick="navigateTo(&#39;sorting&#39;)" id="nav-btn-sorting" class="px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 hover:bg-blue-50 hover:text-blue-600 text-slate-600">
+                    🔃 การจัดเรียง (Sorting)
+                </button><button onclick="navigateTo(&#39;reference&#39;)" id="nav-btn-reference" class="px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 hover:bg-blue-50 hover:text-blue-600 text-slate-600">
+                    📚 ข้อมูลอ้างอิง (Help)
+                </button></div>
+                <!-- Mobile menu button placeholder -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-blue-600 focus:outline-none">
+                        ☰
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200">
+            <div class="px-2 pt-2 pb-3 space-y-1" id="mobile-nav-items"><button onclick="navigateTo(&#39;overview&#39;); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-slate-100 text-slate-700">
+                    🏠 ภาพรวม (Overview)
+                </button><button onclick="navigateTo(&#39;add-filter&#39;); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-slate-100 text-slate-700">
+                    ➕ เพิ่มตัวกรอง (Add Filters)
+                </button><button onclick="navigateTo(&#39;manage-filter&#39;); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-slate-100 text-slate-700">
+                    ⚙️ จัดการตัวกรอง (Manage)
+                </button><button onclick="navigateTo(&#39;sorting&#39;); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-slate-100 text-slate-700">
+                    🔃 การจัดเรียง (Sorting)
+                </button><button onclick="navigateTo(&#39;reference&#39;); toggleMobileMenu()" class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-slate-100 text-slate-700">
+                    📚 ข้อมูลอ้างอิง (Help)
+                </button></div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 min-h-screen">
+        <div id="app-content" class="transition-opacity duration-300" style="opacity: 1;">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 animate-fade-in-up">
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                            <h1 class="text-3xl font-bold text-slate-800 mb-4">การจัดการตัวกรองและการจัดเรียง</h1>
+                            <p class="text-lg text-slate-600 mb-4">
+                                "ขอแนะนำให้คุณใช้ตัวกรองที่เหมาะสมก่อนสร้างรายงานใหม่"
+                            </p>
+                            <p class="text-slate-600 leading-relaxed mb-6">
+                                ตารางข้อมูลบางตารางอาจมีปริมาณข้อมูลมหาศาล การระบุข้อจำกัดหรือตัวกรอง (Filters) 
+                                ในแบบสอบถามฐานข้อมูลจึงเป็นพื้นฐานสำคัญสำหรับการสร้างรายงานที่ดีและรวดเร็ว
+                            </p>
+                            <div class="bg-blue-50 border-l-4 border-blue-500 p-4">
+                                <p class="text-sm text-blue-700 font-semibold">
+                                    💡 เคล็ดลับ: การกรองข้อมูลช่วยลดภาระของระบบและทำให้รายงานของคุณตรงประเด็นมากขึ้น
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                            <h2 class="text-xl font-bold text-slate-800 mb-4">เส้นทางการนำทาง (Navigation)</h2>
+                            <div class="flex items-center space-x-2 text-sm md:text-base text-slate-500 bg-slate-100 p-3 rounded-lg inline-flex">
+                                <span>🏠 Home</span>
+                                <span>→</span>
+                                <span>📄 Reports</span>
+                                <span>→</span>
+                                <span class="font-bold text-blue-600">⚙️ Report Generator</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col justify-center">
+                        <h3 class="text-lg font-semibold text-slate-700 mb-4 text-center">ผลกระทบของการกรองข้อมูล (จำลอง)</h3>
+                        <div class="chart-container">
+                            <canvas id="performanceChart" width="433" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 541.5px;"></canvas>
+                        </div>
+                        <p class="text-xs text-center text-slate-400 mt-4">*กราฟจำลองเพื่อแสดงความแตกต่างของปริมาณข้อมูล</p>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-300 py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="mb-2">สร้างจากเอกสารอ้างอิง: Managing Filters and Sorting</p>
+            <p class="text-sm text-slate-500">สำหรับใช้งานเพื่อการเรียนรู้และอ้างอิงเท่านั้น</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Application Logic -->
+    <script>
+        // --- Data & State ---
+        const appState = {
+            currentView: 'overview',
+            mockData: [
+                { name: 'Sea Breeze Co.', address: '123 Ocean Dr', city: 'Miami', code: 'US-FL' },
+                { name: 'Alpine Logistics', address: '45 Mountain Rd', city: 'Denver', code: 'US-CO' },
+                { name: 'Bangkok Shipping', address: '88 Sukhumvit', city: 'Bangkok', code: 'TH-BKK' },
+                { name: 'Tokyo Traders', address: '1-1 Chiyoda', city: 'Tokyo', code: 'JP-TYO' },
+                { name: 'London Freight', address: '10 Downing St', city: 'London', code: 'UK-LDN' }
+            ],
+            filters: [],
+            sortColumn: 'name',
+            sortDirection: 'asc'
+        };
+
+        const views = [
+            { id: 'overview', label: 'ภาพรวม (Overview)', icon: '🏠' },
+            { id: 'add-filter', label: 'เพิ่มตัวกรอง (Add Filters)', icon: '➕' },
+            { id: 'manage-filter', label: 'จัดการตัวกรอง (Manage)', icon: '⚙️' },
+            { id: 'sorting', label: 'การจัดเรียง (Sorting)', icon: '🔃' },
+            { id: 'reference', label: 'ข้อมูลอ้างอิง (Help)', icon: '📚' }
+        ];
+
+        // --- Core Functions ---
+
+        function init() {
+            renderNav();
+            navigateTo('overview');
+            setupMobileMenu();
+        }
+
+        function navigateTo(viewId) {
+            appState.currentView = viewId;
+            updateNavStyles();
+            
+            const contentDiv = document.getElementById('app-content');
+            contentDiv.style.opacity = '0';
+            
+            setTimeout(() => {
+                renderContent(viewId);
+                contentDiv.style.opacity = '1';
+            }, 300);
+        }
+
+        function renderNav() {
+            const deskNav = document.getElementById('nav-menu');
+            const mobNav = document.getElementById('mobile-nav-items');
+            
+            let deskHTML = '';
+            let mobHTML = '';
+
+            views.forEach(view => {
+                // Desktop
+                deskHTML += `<button onclick="navigateTo('${view.id}')" id="nav-btn-${view.id}" 
+                    class="px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 hover:bg-blue-50 hover:text-blue-600 text-slate-600">
+                    ${view.icon} ${view.label}
+                </button>`;
+                
+                // Mobile
+                mobHTML += `<button onclick="navigateTo('${view.id}'); toggleMobileMenu()" 
+                    class="block w-full text-left px-3 py-2 rounded-md text-base font-medium hover:bg-slate-100 text-slate-700">
+                    ${view.icon} ${view.label}
+                </button>`;
+            });
+
+            deskNav.innerHTML = deskHTML;
+            mobNav.innerHTML = mobHTML;
+        }
+
+        function updateNavStyles() {
+            views.forEach(view => {
+                const btn = document.getElementById(`nav-btn-${view.id}`);
+                if (btn) {
+                    if (view.id === appState.currentView) {
+                        btn.className = "px-3 py-2 rounded-md text-sm font-medium bg-blue-100 text-blue-700 shadow-sm";
+                    } else {
+                        btn.className = "px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 hover:bg-blue-50 hover:text-blue-600 text-slate-600";
+                    }
+                }
+            });
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        function setupMobileMenu() {
+            document.getElementById('mobile-menu-btn').addEventListener('click', toggleMobileMenu);
+        }
+
+        // --- Renderers for each view ---
+
+        function renderContent(viewId) {
+            const container = document.getElementById('app-content');
+            container.innerHTML = ''; // Clear content
+
+            switch (viewId) {
+                case 'overview':
+                    container.innerHTML = getOverviewHTML();
+                    initPerformanceChart();
+                    break;
+                case 'add-filter':
+                    container.innerHTML = getAddFilterHTML();
+                    setupAddFilterInteractions();
+                    break;
+                case 'manage-filter':
+                    container.innerHTML = getManageFilterHTML();
+                    setupManageFilterInteractions();
+                    break;
+                case 'sorting':
+                    container.innerHTML = getSortingHTML();
+                    setupSortingInteractions();
+                    break;
+                case 'reference':
+                    container.innerHTML = getReferenceHTML();
+                    break;
+            }
+        }
+
+        // --- 1. OVERVIEW VIEW ---
+        function getOverviewHTML() {
+            return `
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 animate-fade-in-up">
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                            <h1 class="text-3xl font-bold text-slate-800 mb-4">การจัดการตัวกรองและการจัดเรียง</h1>
+                            <p class="text-lg text-slate-600 mb-4">
+                                "ขอแนะนำให้คุณใช้ตัวกรองที่เหมาะสมก่อนสร้างรายงานใหม่"
+                            </p>
+                            <p class="text-slate-600 leading-relaxed mb-6">
+                                ตารางข้อมูลบางตารางอาจมีปริมาณข้อมูลมหาศาล การระบุข้อจำกัดหรือตัวกรอง (Filters) 
+                                ในแบบสอบถามฐานข้อมูลจึงเป็นพื้นฐานสำคัญสำหรับการสร้างรายงานที่ดีและรวดเร็ว
+                            </p>
+                            <div class="bg-blue-50 border-l-4 border-blue-500 p-4">
+                                <p class="text-sm text-blue-700 font-semibold">
+                                    💡 เคล็ดลับ: การกรองข้อมูลช่วยลดภาระของระบบและทำให้รายงานของคุณตรงประเด็นมากขึ้น
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100">
+                            <h2 class="text-xl font-bold text-slate-800 mb-4">เส้นทางการนำทาง (Navigation)</h2>
+                            <div class="flex items-center space-x-2 text-sm md:text-base text-slate-500 bg-slate-100 p-3 rounded-lg inline-flex">
+                                <span>🏠 Home</span>
+                                <span>→</span>
+                                <span>📄 Reports</span>
+                                <span>→</span>
+                                <span class="font-bold text-blue-600">⚙️ Report Generator</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex flex-col justify-center">
+                        <h3 class="text-lg font-semibold text-slate-700 mb-4 text-center">ผลกระทบของการกรองข้อมูล (จำลอง)</h3>
+                        <div class="chart-container">
+                            <canvas id="performanceChart"></canvas>
+                        </div>
+                        <p class="text-xs text-center text-slate-400 mt-4">*กราฟจำลองเพื่อแสดงความแตกต่างของปริมาณข้อมูล</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        function initPerformanceChart() {
+            const ctx = document.getElementById('performanceChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['ไม่มีตัวกรอง (No Filter)', 'มีตัวกรอง (With Filter)'],
+                    datasets: [{
+                        label: 'จำนวนรายการ (Records)',
+                        data: [15000, 250],
+                        backgroundColor: ['#94a3b8', '#2563eb'],
+                        borderRadius: 6,
+                        barThickness: 50
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    return context.parsed.y + ' รายการ';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: { display: true, text: 'จำนวนข้อมูล (Rows)' }
+                        }
+                    }
+                }
+            });
+        }
+
+        // --- 2. ADD FILTER VIEW ---
+        function getAddFilterHTML() {
+            return `
+                <div class="space-y-6">
+                    <div class="text-center max-w-2xl mx-auto mb-8">
+                        <h2 class="text-2xl font-bold text-slate-800">วิธีการเพิ่มตัวกรองในรายงาน</h2>
+                        <p class="text-slate-600 mt-2">เรียนรู้วิธีการเลือกคอลัมน์และเปิดใช้งานตัวกรองผ่านการจำลองหน้าจอ</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Step List -->
+                        <div class="md:col-span-1 space-y-4">
+                            <div id="step-1" class="step-card bg-white p-4 rounded-lg shadow-sm border-l-4 border-blue-500 cursor-pointer transition-all">
+                                <span class="text-xs font-bold text-blue-500 uppercase">ขั้นตอนที่ 1</span>
+                                <h3 class="font-bold text-slate-800">เลือกคอลัมน์</h3>
+                                <p class="text-sm text-slate-600 mt-1">คลิกที่ชื่อคอลัมน์เพื่อทำการไฮไลท์ (ในตัวอย่างด้านขวา)</p>
+                            </div>
+                            <div id="step-2" class="step-card bg-slate-50 p-4 rounded-lg border-l-4 border-transparent opacity-60">
+                                <span class="text-xs font-bold text-slate-400 uppercase">ขั้นตอนที่ 2</span>
+                                <h3 class="font-bold text-slate-700">คลิกขวา</h3>
+                                <p class="text-sm text-slate-600 mt-1">คลิกปุ่ม "คลิกขวาจำลอง" เพื่อเปิดเมนูคำสั่ง</p>
+                            </div>
+                            <div id="step-3" class="step-card bg-slate-50 p-4 rounded-lg border-l-4 border-transparent opacity-60">
+                                <span class="text-xs font-bold text-slate-400 uppercase">ขั้นตอนที่ 3</span>
+                                <h3 class="font-bold text-slate-700">เลือกเมนู Filters</h3>
+                                <p class="text-sm text-slate-600 mt-1">เลือก Filters > Add to Filter เพื่อเปิดใช้งาน</p>
+                            </div>
+                        </div>
+
+                        <!-- Simulator -->
+                        <div class="md:col-span-2 bg-slate-200 p-4 rounded-xl border border-slate-300 relative select-none">
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden h-96 flex flex-col relative">
+                                <!-- Mock Window Header -->
+                                <div class="bg-gradient-to-r from-slate-700 to-slate-600 px-4 py-2 flex justify-between items-center text-white">
+                                    <span class="text-sm font-medium">Report Generator - Query Properties</span>
+                                    <div class="flex space-x-1">
+                                        <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                                        <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                                        <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Mock Columns Area -->
+                                <div class="flex-1 p-4 flex gap-4 overflow-hidden">
+                                    <!-- Left Column (Source) -->
+                                    <div class="w-1/2 border border-slate-200 rounded bg-white flex flex-col">
+                                        <div class="bg-slate-100 px-3 py-2 text-xs font-bold border-b text-slate-600">Tables/Columns</div>
+                                        <div class="p-2 overflow-y-auto custom-scroll space-y-1 text-sm text-slate-700" id="sim-col-list">
+                                            <div class="sim-col hover:bg-blue-50 p-1 cursor-pointer rounded" data-col="Address1">Address1</div>
+                                            <div class="sim-col hover:bg-blue-50 p-1 cursor-pointer rounded" data-col="AddressCode">AddressCode</div>
+                                            <div class="sim-col hover:bg-blue-50 p-1 cursor-pointer rounded" data-col="AddressName">AddressName</div>
+                                            <div class="sim-col hover:bg-blue-50 p-1 cursor-pointer rounded" data-col="BankCode">BankCode</div>
+                                            <div class="sim-col hover:bg-blue-50 p-1 cursor-pointer rounded" data-col="CityCode">CityCode</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Center Buttons -->
+                                    <div class="flex flex-col justify-center space-y-2">
+                                        <button class="px-2 py-1 bg-slate-200 rounded text-slate-500 text-xs"> >> </button>
+                                        <button class="px-2 py-1 bg-slate-200 rounded text-slate-500 text-xs"> > </button>
+                                    </div>
+
+                                    <!-- Right Column (Selected) -->
+                                    <div class="w-1/2 border border-slate-200 rounded bg-white flex flex-col relative">
+                                        <div class="bg-slate-100 px-3 py-2 text-xs font-bold border-b text-slate-600">Selected Fields</div>
+                                        <div class="p-2 space-y-1 text-sm text-slate-700 relative h-full" id="sim-selected-area">
+                                            <div class="p-1 text-slate-400 italic text-xs pointer-events-none">เลือกคอลัมน์ด้านซ้าย...</div>
+                                        </div>
+                                        
+                                        <!-- Mock Context Menu -->
+                                        <div id="sim-context-menu" class="hidden absolute top-10 left-10 bg-white border border-slate-200 shadow-xl rounded w-48 z-10 text-sm">
+                                            <div class="group relative px-4 py-2 hover:bg-blue-100 cursor-pointer flex justify-between items-center" id="sim-menu-filters">
+                                                <span>Filters</span>
+                                                <span>▶</span>
+                                                <!-- Submenu -->
+                                                <div class="hidden group-hover:block absolute left-full top-0 bg-white border border-slate-200 shadow-xl rounded w-40 ml-[-1px]">
+                                                    <div class="px-4 py-2 hover:bg-blue-100 cursor-pointer text-blue-600 font-semibold" id="sim-menu-add">Add to Filter</div>
+                                                    <div class="px-4 py-2 hover:bg-blue-100 cursor-pointer">Reset</div>
+                                                </div>
+                                            </div>
+                                            <div class="px-4 py-2 hover:bg-blue-100 cursor-pointer text-slate-400">Sorting</div>
+                                            <div class="px-4 py-2 hover:bg-blue-100 cursor-pointer text-slate-400">Show Parent Table(s)</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Action Bar -->
+                                <div class="p-3 bg-slate-50 border-t flex justify-between items-center">
+                                    <div class="text-xs text-slate-500" id="sim-status">สถานะ: รอการเลือกคอลัมน์</div>
+                                    <button id="sim-right-click-btn" class="bg-slate-300 text-slate-500 px-3 py-1 rounded text-sm cursor-not-allowed" disabled>🖱️ จำลองคลิกขวา</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="sim-success-msg" class="hidden bg-green-50 border border-green-200 rounded-lg p-4 text-center text-green-700 animate-bounce">
+                        🎉 ยอดเยี่ยม! คุณได้เปิดใช้งานตัวกรองเรียบร้อยแล้ว ไอคอน Filters จะใช้งานได้ในขั้นตอนถัดไป
+                    </div>
+                </div>
+            `;
+        }
+
+        function setupAddFilterInteractions() {
+            const cols = document.querySelectorAll('.sim-col');
+            const selectedArea = document.getElementById('sim-selected-area');
+            const rightClickBtn = document.getElementById('sim-right-click-btn');
+            const contextMenu = document.getElementById('sim-context-menu');
+            const filtersMenu = document.getElementById('sim-menu-filters');
+            const addAction = document.getElementById('sim-menu-add');
+            const status = document.getElementById('sim-status');
+            const successMsg = document.getElementById('sim-success-msg');
+
+            // Steps UI
+            const step1 = document.getElementById('step-1');
+            const step2 = document.getElementById('step-2');
+            const step3 = document.getElementById('step-3');
+
+            let selectedColName = '';
+
+            // 1. Column Selection
+            cols.forEach(col => {
+                col.addEventListener('click', () => {
+                    // Reset styling
+                    cols.forEach(c => c.classList.remove('bg-blue-100', 'text-blue-700'));
+                    // Select logic
+                    col.classList.add('bg-blue-100', 'text-blue-700');
+                    selectedColName = col.getAttribute('data-col');
+                    
+                    // Move to "Selected Fields" visually
+                    selectedArea.innerHTML = `<div class="p-1 bg-blue-500 text-white rounded cursor-pointer ring-2 ring-blue-300">${selectedColName}</div>`;
+                    
+                    // Update state
+                    rightClickBtn.disabled = false;
+                    rightClickBtn.classList.remove('bg-slate-300', 'text-slate-500', 'cursor-not-allowed');
+                    rightClickBtn.classList.add('bg-slate-800', 'text-white', 'hover:bg-slate-700');
+                    
+                    status.innerText = `สถานะ: เลือกคอลัมน์ ${selectedColName} แล้ว`;
+                    activateStep(step2);
+                });
+            });
+
+            // 2. Right Click Simulation
+            rightClickBtn.addEventListener('click', () => {
+                contextMenu.classList.remove('hidden');
+                status.innerText = 'สถานะ: เปิดเมนูคำสั่งแล้ว';
+                activateStep(step3);
+            });
+
+            // 3. Add to Filter
+            addAction.addEventListener('click', () => {
+                contextMenu.classList.add('hidden');
+                status.innerText = 'สถานะ: เสร็จสมบูรณ์';
+                successMsg.classList.remove('hidden');
+                // Scroll to message
+                successMsg.scrollIntoView({ behavior: 'smooth' });
+            });
+
+            function activateStep(el) {
+                // Dim all
+                [step1, step2, step3].forEach(s => {
+                    s.classList.remove('bg-white', 'shadow-sm', 'border-blue-500');
+                    s.classList.add('bg-slate-50', 'border-transparent', 'opacity-60');
+                });
+                // Highlight current
+                el.classList.remove('bg-slate-50', 'border-transparent', 'opacity-60');
+                el.classList.add('bg-white', 'shadow-sm', 'border-blue-500');
+            }
+        }
+
+        // --- 3. MANAGE FILTER VIEW ---
+        function getManageFilterHTML() {
+            return `
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="bg-blue-100 p-3 rounded-full">
+                            <span class="text-2xl">⚙️</span>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-800">จัดการเงื่อนไขตัวกรอง (Manage Filters)</h2>
+                            <p class="text-slate-600">กำหนดเงื่อนไขตรรกะให้แม่นยำด้วย Operator และ Operand</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <!-- Form Area -->
+                        <div class="lg:col-span-2 bg-white p-6 rounded-xl shadow-md border border-slate-200">
+                            <div class="border-b pb-4 mb-4 flex justify-between items-center">
+                                <h3 class="font-bold text-slate-700">Filter Creation</h3>
+                                <button class="text-slate-400 hover:text-red-500">Reset</button>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-500 uppercase mb-1">[Field]</label>
+                                    <select id="mf-field" class="w-full border rounded p-2 bg-slate-50 focus:ring-2 focus:ring-blue-500 outline-none">
+                                        <option value="AddressName">AddressName</option>
+                                        <option value="CityCode">CityCode</option>
+                                        <option value="CountryCode">CountryCode</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-500 uppercase mb-1">[Operator]</label>
+                                    <select id="mf-operator" class="w-full border rounded p-2 bg-slate-50 focus:ring-2 focus:ring-blue-500 outline-none">
+                                        <option value="Equal To">Equal To (เท่ากับ)</option>
+                                        <option value="Contains">Contains (มีคำว่า)</option>
+                                        <option value="Greater Than">Greater Than (มากกว่า)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-500 uppercase mb-1">[Value]</label>
+                                    <input type="text" id="mf-value" class="w-full border rounded p-2 focus:ring-2 focus:ring-blue-500 outline-none" placeholder="ระบุค่า...">
+                                </div>
+                                <div class="flex items-end space-x-2">
+                                    <button id="mf-add-btn" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded transition">Add to Filter</button>
+                                </div>
+                            </div>
+
+                            <!-- Operand Buttons for multi-filter -->
+                            <div class="flex space-x-3 mb-6 pt-4 border-t border-slate-100">
+                                <span class="text-sm text-slate-500 self-center mr-2">เชื่อมเงื่อนไข:</span>
+                                <button class="px-3 py-1 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded text-sm font-medium" onclick="alert('ฟีเจอร์นี้สำหรับตัวกรองตัวที่ 2 ขึ้นไป')">AND into Filter</button>
+                                <button class="px-3 py-1 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded text-sm font-medium" onclick="alert('ฟีเจอร์นี้สำหรับตัวกรองตัวที่ 2 ขึ้นไป')">OR into Filter</button>
+                            </div>
+
+                            <!-- Filter Summary List -->
+                            <div class="bg-slate-50 rounded-lg border border-slate-200 min-h-[150px]">
+                                <div class="bg-slate-100 px-4 py-2 border-b text-xs font-bold text-slate-500 grid grid-cols-4 gap-2">
+                                    <div class="col-span-1">Field</div>
+                                    <div class="col-span-1">Operator</div>
+                                    <div class="col-span-2">Value</div>
+                                </div>
+                                <div id="mf-list" class="p-2 space-y-1 text-sm text-slate-700">
+                                    <!-- Added filters go here -->
+                                    <div class="text-center text-slate-400 py-8 italic" id="mf-empty-msg">ยังไม่มีตัวกรอง</div>
+                                </div>
+                            </div>
+
+                            <div class="mt-4 flex items-center">
+                                <input type="checkbox" id="dynamic-check" class="h-4 w-4 text-blue-600 rounded border-gray-300">
+                                <label for="dynamic-check" class="ml-2 text-sm text-slate-700 font-medium">Make Filters Dynamic (แสดงหน้าจอนี้ทุกครั้งก่อนรันรายงาน)</label>
+                            </div>
+                        </div>
+
+                        <!-- Explainer Area -->
+                        <div class="bg-blue-50 p-6 rounded-xl h-fit">
+                            <h3 class="font-bold text-blue-800 mb-2">คำอธิบาย Operator</h3>
+                            <div id="op-desc" class="text-sm text-blue-700 bg-white p-4 rounded border border-blue-100 shadow-sm">
+                                เลือก Operator เพื่อดูคำอธิบายที่นี่
+                            </div>
+                            
+                            <h3 class="font-bold text-blue-800 mt-6 mb-2">โครงสร้างตัวกรอง</h3>
+                            <ul class="text-sm text-blue-800 space-y-2 list-disc pl-4">
+                                <li><strong>Field:</strong> คอลัมน์ที่ต้องการกรอง</li>
+                                <li><strong>Operator:</strong> วิธีการเปรียบเทียบ (เช่น เท่ากับ, มากกว่า)</li>
+                                <li><strong>Value:</strong> ค่าที่ต้องการค้นหา</li>
+                                <li><strong>Operand:</strong> ตัวเชื่อม (AND/OR) สำหรับเงื่อนไขซับซ้อน</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function setupManageFilterInteractions() {
+            const opSelect = document.getElementById('mf-operator');
+            const opDesc = document.getElementById('op-desc');
+            const addBtn = document.getElementById('mf-add-btn');
+            const fieldInput = document.getElementById('mf-field');
+            const valInput = document.getElementById('mf-value');
+            const list = document.getElementById('mf-list');
+            const emptyMsg = document.getElementById('mf-empty-msg');
+
+            const opDescriptions = {
+                "Equal To": "<b>Equal To:</b> คืนค่าข้อมูลที่ 'ตรงกันทุกประการ' กับค่าที่ระบุ",
+                "Contains": "<b>Contains:</b> คืนค่าข้อมูลที่มีคำที่ระบุ 'เป็นส่วนประกอบ' (เช่น 'Ban' จะเจอทั้ง 'Bangkok' และ 'Bandung')",
+                "Greater Than": "<b>Greater Than:</b> คืนค่าข้อมูลที่มีค่า 'มากกว่า' ที่ระบุ (ใช้กับตัวเลขหรือวันที่)"
+            };
+
+            // 1. Update description on change
+            opSelect.addEventListener('change', () => {
+                opDesc.innerHTML = opDescriptions[opSelect.value] || "เลือก Operator...";
+            });
+            // Init description
+            opDesc.innerHTML = opDescriptions[opSelect.value];
+
+            // 2. Add Filter Logic
+            addBtn.addEventListener('click', () => {
+                const val = valInput.value.trim();
+                if (!val) {
+                    alert('กรุณาระบุค่า (Value)');
+                    return;
+                }
+
+                if (emptyMsg) emptyMsg.style.display = 'none';
+
+                const item = document.createElement('div');
+                item.className = "grid grid-cols-4 gap-2 px-2 py-2 bg-white border border-slate-100 rounded shadow-sm hover:shadow-md transition-shadow animate-fade-in";
+                item.innerHTML = `
+                    <div class="col-span-1 font-medium text-blue-600">${fieldInput.value}</div>
+                    <div class="col-span-1 text-slate-500">${opSelect.value}</div>
+                    <div class="col-span-2 font-mono bg-slate-50 px-1 rounded">${val}</div>
+                `;
+                list.appendChild(item);
+
+                // Clear input
+                valInput.value = '';
+                valInput.focus();
+            });
+        }
+
+        // --- 4. SORTING VIEW ---
+        function getSortingHTML() {
+            return `
+                <div class="space-y-6">
+                     <div class="flex items-center space-x-4 mb-6">
+                        <div class="bg-indigo-100 p-3 rounded-full">
+                            <span class="text-2xl">🔃</span>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-slate-800">การจัดลำดับข้อมูล (Managing Sort Order)</h2>
+                            <p class="text-slate-600">ทดลองจัดเรียงข้อมูล Ascending (น้อยไปมาก) และ Descending (มากไปน้อย)</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow border border-slate-200 overflow-hidden">
+                        <!-- Toolbar -->
+                        <div class="p-4 bg-slate-50 border-b flex justify-between items-center">
+                            <div class="flex items-center space-x-2">
+                                <span class="text-sm font-bold text-slate-600">จัดเรียงโดย:</span>
+                                <select id="sort-col-select" class="border rounded px-2 py-1 text-sm outline-none focus:border-blue-500">
+                                    <option value="name">Company Name</option>
+                                    <option value="city">City</option>
+                                </select>
+                            </div>
+                            <div class="flex space-x-2">
+                                <button id="sort-asc-btn" class="flex items-center space-x-1 px-3 py-1 bg-white border border-slate-300 rounded hover:bg-blue-50 hover:text-blue-600 text-sm transition">
+                                    <span>A-Z</span>
+                                    <span>Ascending</span>
+                                </button>
+                                <button id="sort-desc-btn" class="flex items-center space-x-1 px-3 py-1 bg-white border border-slate-300 rounded hover:bg-blue-50 hover:text-blue-600 text-sm transition">
+                                    <span>Z-A</span>
+                                    <span>Descending</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Table -->
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-100 text-slate-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-b">Company Name</th>
+                                        <th class="p-4 font-semibold border-b">Address</th>
+                                        <th class="p-4 font-semibold border-b">City</th>
+                                        <th class="p-4 font-semibold border-b">Code</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="sort-table-body" class="text-slate-700 text-sm">
+                                    <!-- Rows injected by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="p-3 bg-slate-50 text-xs text-slate-400 text-center border-t">
+                            ข้อมูลจำลองเพื่อการสาธิต
+                        </div>
+                    </div>
+
+                    <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded shadow-sm mt-6">
+                        <h4 class="font-bold text-yellow-800">💡 ข้อสังเกต</h4>
+                        <p class="text-sm text-yellow-700 mt-1">
+                            การจัดเรียง (Sorting) ทำได้โดยการคลิกขวาที่คอลัมน์แล้วเลือก "Add to Sort Order" ในหน้าจอ Report Generator จริง หรือคลิกที่ไอคอน Sorting บนแถบเครื่องมือ
+                        </p>
+                    </div>
+                </div>
+            `;
+        }
+
+        function setupSortingInteractions() {
+            const tableBody = document.getElementById('sort-table-body');
+            const colSelect = document.getElementById('sort-col-select');
+            const btnAsc = document.getElementById('sort-asc-btn');
+            const btnDesc = document.getElementById('sort-desc-btn');
+
+            function renderTable() {
+                const col = colSelect.value; // 'name' or 'city'
+                const dir = appState.sortDirection; // 'asc' or 'desc'
+
+                // Sort logic
+                const sorted = [...appState.mockData].sort((a, b) => {
+                    const valA = a[col].toLowerCase();
+                    const valB = b[col].toLowerCase();
+                    if (valA < valB) return dir === 'asc' ? -1 : 1;
+                    if (valA > valB) return dir === 'asc' ? 1 : -1;
+                    return 0;
+                });
+
+                // Render HTML
+                tableBody.innerHTML = sorted.map(row => `
+                    <tr class="hover:bg-slate-50 border-b last:border-0 transition-colors">
+                        <td class="p-4 font-medium text-slate-800">${row.name}</td>
+                        <td class="p-4 text-slate-500">${row.address}</td>
+                        <td class="p-4">
+                            <span class="bg-blue-100 text-blue-700 px-2 py-1 rounded text-xs font-bold">${row.city}</span>
+                        </td>
+                        <td class="p-4 font-mono text-slate-500">${row.code}</td>
+                    </tr>
+                `).join('');
+
+                // Update Button Styles
+                if (dir === 'asc') {
+                    btnAsc.classList.add('bg-blue-100', 'border-blue-300', 'text-blue-700');
+                    btnDesc.classList.remove('bg-blue-100', 'border-blue-300', 'text-blue-700');
+                } else {
+                    btnDesc.classList.add('bg-blue-100', 'border-blue-300', 'text-blue-700');
+                    btnAsc.classList.remove('bg-blue-100', 'border-blue-300', 'text-blue-700');
+                }
+            }
+
+            // Listeners
+            btnAsc.addEventListener('click', () => {
+                appState.sortDirection = 'asc';
+                renderTable();
+            });
+            btnDesc.addEventListener('click', () => {
+                appState.sortDirection = 'desc';
+                renderTable();
+            });
+            colSelect.addEventListener('change', renderTable);
+
+            // Initial render
+            renderTable();
+        }
+
+        // --- 5. REFERENCE VIEW ---
+        function getReferenceHTML() {
+            return `
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <div class="text-center">
+                        <h2 class="text-3xl font-bold text-slate-800">คู่มืออ้างอิง (Reference)</h2>
+                        <p class="text-slate-600 mt-2">คำอธิบายศัพท์เทคนิคและตัวดำเนินการต่างๆ</p>
+                    </div>
+
+                    <!-- Operators Table -->
+                    <div class="bg-white rounded-xl shadow-sm border overflow-hidden">
+                        <div class="bg-slate-800 text-white px-6 py-4">
+                            <h3 class="font-bold text-lg">ตารางตัวดำเนินการ (Operators)</h3>
+                        </div>
+                        <div class="p-6">
+                            <table class="w-full text-sm">
+                                <thead>
+                                    <tr class="border-b-2 border-slate-200 text-left">
+                                        <th class="pb-3 font-bold text-slate-700 w-1/3">ตัวดำเนินการ (Operator)</th>
+                                        <th class="pb-3 font-bold text-slate-700">คำอธิบาย (Description)</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100">
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Equal To</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่เท่ากับค่าที่กำหนด</td></tr>
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Different From</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่แตกต่างจากค่าที่กำหนด (ไม่เท่ากับ)</td></tr>
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Greater Than</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่มีค่ามากกว่าค่าที่กำหนด</td></tr>
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Greater or Equal</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่มีค่ามากกว่าหรือเท่ากับค่าที่กำหนด</td></tr>
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Less Than</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่มีค่าน้อยกว่าค่าที่กำหนด</td></tr>
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Less Than or Equal</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่มีค่าน้อยกว่าหรือเท่ากับค่าที่กำหนด</td></tr>
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Contains</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่มีข้อความที่ระบุเป็นส่วนประกอบ</td></tr>
+                                    <tr class="hover:bg-slate-50"><td class="py-3 font-mono text-blue-600">Between</td><td class="py-3 text-slate-600">คืนค่าข้อมูลที่อยู่ระหว่างค่าแรก (Value) และค่าที่สอง (Value2)</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Help Topics List -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h3 class="font-bold text-slate-800 mb-4">หัวข้อความช่วยเหลืออื่นๆ</h3>
+                            <ul class="space-y-2 text-sm text-blue-600">
+                                <li><a href="#" class="hover:underline">Create a New Report</a></li>
+                                <li><a href="#" class="hover:underline">Load a Report</a></li>
+                                <li><a href="#" class="hover:underline">Customize a Report</a></li>
+                                <li><a href="#" class="hover:underline">Learn About Advanced Features</a></li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                            <h3 class="font-bold text-slate-800 mb-4">คำสั่ง Operand</h3>
+                            <div class="space-y-4">
+                                <div>
+                                    <span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded text-xs font-bold">AND</span>
+                                    <p class="text-xs text-slate-600 mt-1">แสดงผลเมื่อเงื่อนไขทั้งสองเป็นจริง (Filter1 และ Filter2)</p>
+                                </div>
+                                <div>
+                                    <span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded text-xs font-bold">OR</span>
+                                    <p class="text-xs text-slate-600 mt-1">แสดงผลเมื่อเงื่อนไขใดเงื่อนไขหนึ่งเป็นจริง (Filter1 หรือ Filter2)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Initialize App
+        document.addEventListener('DOMContentLoaded', init);
+
+    </script>
+
+</body></html>
